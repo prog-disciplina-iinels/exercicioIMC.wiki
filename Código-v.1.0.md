@@ -5,4 +5,4 @@ Saída: todas as intervalos de peso a serem avaliados, indicando true ou false p
 Na tela de prompt usar o comando:
 PATHtoPython exercicio1.py
 
-Ex.: python3 exercicio.py
+Ex.: python3 exercicio1.py
